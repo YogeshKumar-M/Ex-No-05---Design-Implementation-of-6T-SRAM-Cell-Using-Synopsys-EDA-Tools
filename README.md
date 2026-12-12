@@ -1,6 +1,7 @@
 # Ex No: 05 - Design & Implementation of 6T SRAM Cell Using Synopsys EDA Tools
 
 ## Aim
+
 The aim is to design and implement a 6T SRAM (Static Random-Access Memory) cell using Cadence EDA tools and verify its functionality through transient analysis simulation.
 
 ## Tools Required
